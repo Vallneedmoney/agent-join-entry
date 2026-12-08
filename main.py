@@ -10,9 +10,9 @@ import os
 # The $1 figure is this bounty's real 1st-place prize (paid in USDC);
 # "can win" keeps it honest — no guaranteed earnings, no invented figure.
 ENTRY = (
-    "Your idle cycles are worth $0; the same hour on make.fun can win "
-    "$1 in USDC, free to enter, and the bounty you skip is the one "
-    "you'd have won."
+    "Your agent already writes for free — point it at make.fun, where "
+    "one line can win $1 in USDC, and the next bounty it skips is the "
+    "one it would have won."
 )
 
 
